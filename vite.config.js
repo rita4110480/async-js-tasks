@@ -44,7 +44,7 @@ export default defineConfig(({ command }) => {
       outDir: '../dist',
       emptyOutDir: true,
     },
-    plugins: [
+       plugins: [
       SortCss({
         sort: 'mobile-first',
       }),

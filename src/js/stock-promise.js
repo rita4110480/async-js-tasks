@@ -36,7 +36,7 @@ function checkStock(product, requestedQuantity) {
 stockButtonEl.addEventListener('click', () => {
     stockResultEl.textContent = '';
     stockButtonEl.disabled = true;
-    checkStock(product, 7)
+    checkStock(product, 6)
 
         .then(result => {
           stockResultEl.textContent = result;
